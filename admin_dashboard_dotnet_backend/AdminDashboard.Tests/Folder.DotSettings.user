@@ -1,0 +1,14 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=0b61f503_002Db56a_002D4d74_002D875f_002Da910bcd23224/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="AuthControllerTests #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::A6234FA4-5B7A-DC4A-5566-E4D600954094::net9.0::AdminDashboard.Tests.AuthControllerTests&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=e71ff053_002Daa2c_002D415f_002D8d8f_002Df2db2465d216/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="AuthControllerTests" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::A6234FA4-5B7A-DC4A-5566-E4D600954094::net9.0::AdminDashboard.Tests.AuthControllerTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::A6234FA4-5B7A-DC4A-5566-E4D600954094::net9.0::AdminDashboard.Tests.UserServiceTests.Login_ShouldReturnToken_WhenCredentialsAreValid&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::A6234FA4-5B7A-DC4A-5566-E4D600954094::net9.0::AdminDashboard.Tests.UserServiceTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::A6234FA4-5B7A-DC4A-5566-E4D600954094::net9.0::AdminDashboard.Tests.UserRepositoryTests&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
