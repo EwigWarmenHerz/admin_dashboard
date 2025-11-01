@@ -68,7 +68,7 @@ var mqConnection = await RabbitMqConnection.CreateAsync(
 );
 builder.Services.AddSingleton(mqConnection);
 builder.Services.AddScoped<Producer>();
-builder.Services.AddHostedService<Consumer>();
+//builder.Services.AddHostedService<Consumer>();
 var app = builder.Build();
 using (var scope = app.Services.CreateScope()) {
     var db = scope.ServiceProvider.GetRequiredService<StoreContext>();
@@ -77,7 +77,7 @@ using (var scope = app.Services.CreateScope()) {
 app.MapPost("/publish", async (Producer producer, HttpContext ctx) => {
     using var reader = new StreamReader(ctx.Request.Body);
     var message = await reader.ReadToEndAsync();
-    await producer.PublishUserEventAsync(message);
+    await producer.PublishCallAsync(message);
     return Results.Ok($"Sent async message: {message}");
 });
 

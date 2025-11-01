@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Identity;
 namespace admin_dashboard_dotnet_backend.Utilities.Security;
 
 public class PasswordUtilities: IPasswordUtilities {
-    private static readonly PasswordHasher<string> PasswordHasher = new PasswordHasher<string>();
+    private static readonly PasswordHasher<string> PasswordHasher = new();
     public string HashPassword(string password) {
         return PasswordHasher.HashPassword(null, password);
     }

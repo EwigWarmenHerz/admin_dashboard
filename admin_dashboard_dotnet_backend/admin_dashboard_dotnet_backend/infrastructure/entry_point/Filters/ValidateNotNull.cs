@@ -10,6 +10,7 @@ public class ValidateNotNull(ILogger<ValidateNotNull> logger): IActionFilter {
     
     public void OnActionExecuting(ActionExecutingContext context) {
         var dto = context.ActionArguments.Values.FirstOrDefault();
+        logger.LogInformation($"Validating {dto?.GetType().Name}");
         if (dto == null) {
             context.Result = new BadRequestObjectResult("Body can't be null");
             return;
